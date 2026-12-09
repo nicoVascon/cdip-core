@@ -1,0 +1,12 @@
+# Copy to cdip_paths.yaml (in the repository root, any parent folder, or ~/.config/cdip/) and fill in.
+# Any entry can be overridden by the environment variable CDIP_<NAME>, e.g. CDIP_RESULTS.
+DATA: /path/to/datasets                    # images and annotations
+JPEGAI_DATA: /path/to/jpeg-ai-data         # datasets encoded with JPEG AI (latent representations, decoded images)
+JPEGAI_VM: /path/to/JPEG-AI/vm             # JPEG AI reference software
+WORKSPACE: /path/to/workspace              # dataset configs, annotations and model configs
+RESULTS: /path/to/results                  # experiment results, checkpoints and analysis outputs
+YOLO_SAM2: /path/to/YOLO_SAM2              # YOLO-SAM2 code folder
+DETECTRON2_DIR: /path/to/Detectron2        # no longer used (cdip-detectron2 must be installed); kept for old configs
+OPTUNA_DB: /path/to/optuna.db              # SQLite file used as Optuna storage
+PRETRAINED: /path/to/pretrained            # pretrained model weights (e.g. yolov8l.pt)
+CACHE: /local/<user>/cdip_cache            # memory-mapped training caches; a local (non-NFS) disk on every machine

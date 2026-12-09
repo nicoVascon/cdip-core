@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+*venv*/
+.ipynb_checkpoints/
+
+# local paths (see core/cdip_paths.example.yaml)
+cdip_paths.yaml

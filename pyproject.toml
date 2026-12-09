@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdip-core"
+version = "0.3.4"
+description = "Shared building blocks for Compressed-Domain Image Processing (CDIP) projects"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Nicolas Vasconcellos" }]
+dependencies = ["numpy", "torch", "matplotlib"]
+
+[project.optional-dependencies]
+# TensorBoard_Functions uses TensorFlow's summary writer
+tensorboard = ["tensorflow"]
+# cdip_core.detection.detectron2 needs the CDIP fork of Detectron2
+# (provides DatasetMapper_LatentRep); install it separately.
+detection = ["opencv-python"]
+
+[tool.setuptools.packages.find]
+include = ["cdip_core*"]
